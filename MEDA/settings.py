@@ -100,6 +100,7 @@ CORS_ALLOWED_ORIGINS = [
     "http://192.168.0.128:4200",
     "http://192.168.0.128:8000",
     "http://192.168.0.128",
+    "https://osaat-frontend.onrender.com",
 ]
 
 # Legacy fallback
